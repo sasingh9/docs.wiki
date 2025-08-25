@@ -1,6 +1,6 @@
 Welcome to the docs wiki!
 
-[Project Alpha: AI Development POC Infographic](https://g.co/gemini/share/a93f9845407d)
+[AI Development POC Infographic](https://g.co/gemini/share/a93f9845407d)
 
 [Developer's worklog](https://github.com/sasingh9/docs/raw/refs/heads/main/Developer%20Worklog.docx)
 
